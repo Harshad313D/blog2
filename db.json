@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "name": "harshad",
+      "email": "hdexamples@gmail.com",
+      "password": "123",
+      "role": "student",
+      "branch":"science",
+      "id": 1
+    },
+    {
+      "name": "harshad",
+      "email": "hdexamples@gmail.com",
+      "password": "123",
+      "id": 2
+    },
+    {
+      "name": "hd",
+      "email": "hdexamples@gmail.com",
+      "password": "123",
+      "id": 3
+    },
+    {
+      "name": "aryan",
+      "email": "ar@gmail.com",
+      "password": "345",
+      "id": 4
+    },
+    {
+      "name": "hsaadf",
+      "email": "hdexamples@gmail.comq23",
+      "password": "535",
+      "id": 5
+    },
+    {
+      "name": "aniket",
+      "email": "Aniket@gmail.com",
+      "password": "123",
+      "id": 6
+    },
+    {
+      "email": "hdexamples@gmail.com",
+      "password": "123",
+      "id": 7
+    },
+    {
+      "id": 8
+    },
+    {
+      "id": 9
+    },
+    {
+      "email": "hdexamples@gmail.com",
+      "password": "123",
+      "id": 10
+    },
+    {
+      "email": "hdexamples@gmail.com",
+      "password": "123",
+      "id": 11
+    }
+  ],
+  "product": []
+}
